@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta property="og:image" content="favicon.ico" />
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moka's birthday</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main>
+        <h1>Moka's birthday in </h1>
+        <div class="container">
+          <div class="counter-container">
+            <span id="days" class="counter">0</span>
+            <span>Days</span>
+          </div>
+          <div class="counter-container">
+            <span id="hours" class="counter">0</span>
+            <span>Hours</span>
+          </div>
+          <div class="counter-container">
+            <span id="minutes" class="counter">0</span>
+            <span>Minutes</span>
+          </div>
+          <div class="counter-container">
+            <span id="seconds" class="counter">0</span>
+            <span>Seconds</span>
+          </div>
+        </div>
+      </main>
+      <div id="final-button">
+        <span>🎉 Let's begin 🎉</span>
+        <button id="cat-button">
+          <img src="./cat3.png" alt="Cat Head">
+        </button>
+      </div>
+      <div class="bordure"></div>
+<div id="balloons-container"></div>
+<!-- Conteneur pour le texte -->
+<div id="birthday-text">
+  <p id="happy-birthday">Happy Birthday<br>Moka</p>
+</div>
+<!-- Conteneur pour envloppe  -->
+<!-- Conteneur pour l'enveloppe -->
+<div id="containers" class="hidden">
+  <div class="containers">
+    <div class="valentines">
+    <div class="envelope"></div>
+    <div class="front"></div>
+      <div class="card">
+        <div class="text"><strong>Dear Moka.</strong>
+          <p>
+            Wishing you the most wonderful day filled with love, laughter, and joy.</br>
+            You're truly special, and I hope this year brings you everything your heart desires.</br>
+            Enjoy your special day! </br>
+            &nbsp;&nbsp;&nbsp;&nbsp;With love,</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hamza</div> 
+          </p>
+      </div>
+      <div class="hearts">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+        <div class="four"></div>
+        <div class="five"></div>
+      </div>
+    </div>
+  </div>
+  <div class="shadow"></div>
+</div>
+
+
+<!-- Conteneur pour music-->
+<audio id="audio" >
+  <source src="music.mp3" type="audio/mp3">
+  Votre navigateur ne prend pas en charge la balise audio.
+</audio>
+<!-- Deuxième bouton sous forme d'image -->
+<button id="reset-button" style="display: none;">
+  <img src="img.png" alt="Réinitialiser">
+</button>
+
+
+
+  <script src="./script.js"></script>
+  <script src="./snow.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</body>
+</html>
